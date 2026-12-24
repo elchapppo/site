@@ -1,24 +1,106 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <title>Mes Projets</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez les projets artistiques d'Axel Jubier.">
+    <title>Projets — Axel Jubier</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
-    <nav>
-      <a href="index">Accueil</a>
-      <a href="a-propos">À propos</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
 
-  <main>
-    <h1>Projets</h1>
-    <p>Vous retrouverez ici mes projets à travers différents médiums, <br>
-        tels que la photographie, le cinéma, le dessin, l'aquarelle, la sculpture, <br>
-        le game art, le web design, et plus encore.</p>
-  </main>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html" aria-label="Retour à l'accueil">AJ<span>.</span></a>
+
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+            Menu
+        </button>
+
+        <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+            <a href="index.html">Accueil</a>
+            <a class="active" href="projets.html">Projets</a>
+            <a href="a-propos.html">À propos</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <p class="eyebrow">Mes projets</p>
+            <h1>Explorer les formes,<br><em>les matières</em> et les récits.</h1>
+            <p>
+                Photographie, cinéma, dessin, aquarelle, sculpture, game art
+                et web design : chaque médium ouvre une nouvelle façon de regarder.
+            </p>
+        </section>
+
+        <section class="projects-page" aria-labelledby="projects-title">
+            <h2 id="projects-title" class="visually-hidden">Liste des projets</h2>
+
+            <div class="filters" aria-label="Filtrer les projets">
+                <button class="filter-button active" type="button" data-filter="all">Tout</button>
+                <button class="filter-button" type="button" data-filter="photo">Photographie</button>
+                <button class="filter-button" type="button" data-filter="dessin">Dessin</button>
+                <button class="filter-button" type="button" data-filter="numerique">Numérique</button>
+            </div>
+
+            <div class="project-grid project-grid-page">
+                <article class="project-card" data-category="photo">
+                    <div class="artwork artwork-red"><span>01</span></div>
+                    <div class="project-caption">
+                        <h3>Fragments de lumière</h3>
+                        <p>Photographie · 2025</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="dessin">
+                    <div class="artwork artwork-blue"><span>02</span></div>
+                    <div class="project-caption">
+                        <h3>Bleu profond</h3>
+                        <p>Dessin · 2025</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="numerique">
+                    <div class="artwork artwork-green"><span>03</span></div>
+                    <div class="project-caption">
+                        <h3>Racines numériques</h3>
+                        <p>Game art · 2025</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="photo">
+                    <div class="artwork artwork-yellow"><span>04</span></div>
+                    <div class="project-caption">
+                        <h3>Silence urbain</h3>
+                        <p>Photographie · 2024</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="dessin">
+                    <div class="artwork artwork-pink"><span>05</span></div>
+                    <div class="project-caption">
+                        <h3>Corps en mouvement</h3>
+                        <p>Aquarelle · 2024</p>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="numerique">
+                    <div class="artwork artwork-purple"><span>06</span></div>
+                    <div class="project-caption">
+                        <h3>Monde parallèle</h3>
+                        <p>Web design · 2024</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Axel Jubier</p>
+        <p>Portfolio réalisé en HTML, CSS et JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

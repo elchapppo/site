@@ -1,22 +1,73 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <title>Mes Projets</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez le parcours et la démarche artistique d'Axel Jubier.">
+    <title>À propos — Axel Jubier</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <header>
-    <nav>
-      <a href="index">Accueil</a>
-      <a href="projets">Projets</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
 
-  <main>
-    <h1>À propos</h1>
-    <p>[insérer ici gros blabla sur moi]</p>
-  </main>
+<body>
+    <header class="site-header">
+        <a class="logo" href="index.html" aria-label="Retour à l'accueil">AJ<span>.</span></a>
+
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+            Menu
+        </button>
+
+        <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+            <a href="index.html">Accueil</a>
+            <a href="projets.html">Projets</a>
+            <a class="active" href="a-propos.html">À propos</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-intro about-intro">
+            <p class="eyebrow">À propos</p>
+            <h1>Salut, je suis Axel.<br><em>Artiste en devenir.</em></h1>
+        </section>
+
+        <section class="about-content">
+            <div class="portrait" role="img" aria-label="Portrait abstrait d'Axel Jubier">
+                <span>AJ</span>
+            </div>
+
+            <div class="about-text">
+                <h2>Ma démarche</h2>
+                <p>
+                    Je suis un artiste multidisciplinaire passionné par la manière dont
+                    les images peuvent raconter une histoire. J'aime passer d'un médium
+                    à l'autre pour découvrir de nouvelles possibilités.
+                </p>
+                <p>
+                    Mon travail explore les émotions, les paysages, les matières et les
+                    détails du quotidien. Chaque création est une invitation à ralentir
+                    et à regarder autrement.
+                </p>
+
+                <h2>Mes médiums</h2>
+                <ul class="medium-list">
+                    <li>Photographie</li>
+                    <li>Dessin & aquarelle</li>
+                    <li>Cinéma</li>
+                    <li>Sculpture</li>
+                    <li>Game art</li>
+                    <li>Web design</li>
+                </ul>
+
+                <a class="button" href="index.html#contact">Me contacter</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year"></span> Axel Jubier</p>
+        <p>Portfolio réalisé en HTML, CSS et JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
